@@ -34,6 +34,6 @@ Copy any file from `src/svg/` (e.g. `src/svg/cart.svg`). Each is a self-containe
 Every app that pulled this repo gets the new icon on `git submodule update --remote`.
 
 ## Icon set
-`grid`, `capsule`, `users`, `cart`, `user` (growing over time).
+`grid`, `capsule`, `users`, `cart`, `user`, `store`, `license`, `phone`, `location`, `bell`, `chart`, `help`, `chevron`, `warning`, `search`, `plus`, `image` (17, growing).
 
 MIT License.
