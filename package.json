@@ -1,0 +1,11 @@
+{
+  "name": "premium-icons",
+  "version": "1.0.0",
+  "description": "My own hand-made 24x24 stroke icon set (currentColor). Framework-agnostic SVGs + a React <Icon/>.",
+  "license": "MIT",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "files": ["src"],
+  "keywords": ["icons", "svg", "react", "currentColor"]
+}
